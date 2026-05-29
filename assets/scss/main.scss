@@ -1,0 +1,36 @@
+@use './_fonts.scss';
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'google-sans';
+}
+
+.container {
+	max-width: 1110px;
+	margin: auto;
+	border-radius: 16px;
+	border: 1px solid #E1E1E1;
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+
+	& + & { margin-top: 24px }
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+button {
+	border: none;
+	background: none;
+	cursor: pointer;
+}
+
+li {
+	list-style: none;
+}
