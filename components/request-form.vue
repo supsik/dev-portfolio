@@ -23,12 +23,11 @@
 					id="phone"
 					v-model="formData.phone"
 					type="tel"
+					v-maska="'+7 (###) ###-##-##'"
 					class="form__input"
-					:class="{ 'error': errors.phone }"
 					placeholder="+7 (___) ___-__-__"
 					:disabled="pending"
 				/>
-				<span v-if="errors.phone" class="form__error">{{ errors.phone }}</span>
 			</div>
 			<div class="form__group">
 				<label for="email" class="form__label">Email <span class="required">*</span></label>
@@ -92,7 +91,6 @@ const formData = reactive<FormData>({
 
 const errors = reactive({
 	name    : '',
-	phone   : '',
 	email   : '',
 	comment : ''
 })
@@ -135,11 +133,6 @@ const validateForm = (): boolean => {
 		isValid = false
 	} else if (formData.name.length < 2) {
 		errors.name = 'Имя должно содержать минимум 2 символа'
-		isValid = false
-	}
-	
-	if (formData.phone && !/^[\d\s\+\(\)\-]+$/.test(formData.phone)) {
-		errors.phone = 'Введите корректный номер телефона'
 		isValid = false
 	}
 	
