@@ -1,75 +1,43 @@
-# Nuxt Minimal Starter
+# README.md
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+## Оглавление
+1. [О проекте](#о-проекте)
+2. [Стек технологий](#стек-технологий)
+3. [Установка и запуск](#установка-и-запуск)
+4. [Реализация формы](#реализация-формы)
+5. [Адаптивность](#адаптивность)
+6. [AI-инструменты](#ai-инструменты)
+7. [Что сделано с помощью ИИ](#что-сделано-с-помощью-ии)
+8. [Что пришлось исправлять вручную](#что-пришлось-исправлять-вручную)
 
-## Setup
+---
 
-Make sure to install dependencies:
+## О проекте
+
+[Описание проекта]
+
+---
+
+## Стек технологий
+
+- **Vue 3** - Composition API, script setup, ref
+- **TypeScript** - типизация данных
+- **SCSS** - стилизация, медиа-запросы
+- **Vite** - сборка проекта
+
+---
+
+## Установка и запуск
 
 ```bash
-# npm
+# Установка зависимостей
 npm install
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+# Запуск dev-сервера
 npm run dev
 
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
+# Сборка проекта
 npm run build
 
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
+# Предпросмотр сборки
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
