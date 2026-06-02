@@ -3,6 +3,10 @@
 		<hero />
 		<stack />
 		<soft-skills />
+		<approach />
+		<ai-integration />
+		<experience />
+		<request-form />
 	</div>
 </template>
 <script setup lang="ts">

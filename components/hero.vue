@@ -11,7 +11,7 @@
 		</ul>
 	</div>
 </template>
-<script setup>
+<script setup lang="ts">
 
 </script>
 <style lang='scss'>
@@ -21,14 +21,15 @@
 	align-items: center;
 
 	h1 {
-		font-size: 42px;
+		font-size: clamp(1.25rem, 0.8257rem + 1.8349vw, 2rem);
 		margin-top: 24px;
 	}
 }
 
 .hero__pfp {
-	width: 240px;
-	height: 240px;
+	width: 30%;
+	max-width: 240px;
+	aspect-ratio: 1;
 	border-radius: 100%;
 	overflow: hidden;
 
@@ -43,6 +44,12 @@
 	display: flex;
 	flex-direction: column;
 	gap: 16px;
+
+	li {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
 
 	a {
 		color: #1d7bed;

@@ -44,5 +44,21 @@ const tagsData = ref([
 			}
 		}
 	}
+
+	@media (max-width: 768px) {
+		ul { gap: 8px }
+
+		li {
+			padding: 6px 12px;
+			font-size: 14px;
+		}
+	}
+
+	@media (max-width: 520px) {
+		li {
+			padding: 4px 8px;
+			font-size: 12px;
+		}
+	}
 }
 </style>
